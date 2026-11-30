@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+frontend/node_modules/
+*.tsbuildinfo
+*.part
+.DS_Store
+Thumbs.db
+# NOTE: frontend/dist is committed on purpose so end users don't need Node.js
+
+# Your saved projects and generated certificates (may contain personal data) – never pushed to GitHub
+/projects/
+/exports/

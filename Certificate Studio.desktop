@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Certificate Studio
+Comment=Generate certificates from a PDF template
+Exec=sh -c 'cd "$(dirname "%k")" && ./start_certificate_studio.sh'
+Icon=x-office-document
+Terminal=true
+Categories=Office;
